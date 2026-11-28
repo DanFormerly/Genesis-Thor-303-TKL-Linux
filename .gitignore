@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.tmp
+*.pcap
+*.pcapng
+layout.svg
+thor303-tkl-layout.png
+*.kate-swp
